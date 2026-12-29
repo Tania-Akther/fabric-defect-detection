@@ -1,0 +1,8 @@
+{
+  "cnn_pytorch_ms_per_image": 319.9879999992845,
+  "cnn_onnx_ms_per_image": 182.24890000055893,
+  "patchcore_pytorch_ms_per_image": 785.0641999975778,
+  "onnx_max_abs_diff": 2.384185791015625e-06,
+  "onnx_file_mb": 44.7,
+  "note": "One AITEX image (4096x256 px, 16 tiles), batch of 16, CPU only, median of repeated runs."
+}

@@ -1,0 +1,22 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Dataset (download with scripts/download_data.py; images belong to AITEX)
+data/raw/
+data/cache/
+
+# Trained models (rebuild with the training scripts)
+models/
+
+# Raw score arrays and logs
+reports/scores_*.npz
+*.log
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,70 @@
+{
+  "tile": {
+    "auroc": 0.771130713712911,
+    "average_precision": 0.24186341458370947,
+    "f1": 0.25925925925925924,
+    "precision": 0.6363636363636364,
+    "recall": 0.16279069767441862,
+    "false_positive_rate": 0.005517241379310344,
+    "n_positive": 43,
+    "n_negative": 725,
+    "auroc_95ci": [
+      0.7005768147124527,
+      0.8688965423587308
+    ],
+    "threshold": 0.34278201151465293
+  },
+  "image": {
+    "auroc": 0.8142857142857143,
+    "average_precision": 0.7829935125110427,
+    "f1": 0.7272727272727273,
+    "precision": 0.5714285714285714,
+    "recall": 1.0,
+    "false_positive_rate": 0.5357142857142857,
+    "n_positive": 20,
+    "n_negative": 28,
+    "auroc_95ci": [
+      0.686058201058201,
+      0.9241886358408097
+    ],
+    "threshold": 0.07967133459324685,
+    "recall_by_defect": {
+      "Broken end": {
+        "images": 2,
+        "caught": 2,
+        "recall": 1.0
+      },
+      "Broken pick": {
+        "images": 2,
+        "caught": 2,
+        "recall": 1.0
+      },
+      "Broken yarn": {
+        "images": 4,
+        "caught": 4,
+        "recall": 1.0
+      },
+      "Cut selvage": {
+        "images": 1,
+        "caught": 1,
+        "recall": 1.0
+      },
+      "Fuzzyball": {
+        "images": 7,
+        "caught": 7,
+        "recall": 1.0
+      },
+      "Nep": {
+        "images": 2,
+        "caught": 2,
+        "recall": 1.0
+      },
+      "Warp ball": {
+        "images": 2,
+        "caught": 2,
+        "recall": 1.0
+      }
+    }
+  },
+  "model": "Texture features + random forest"
+}
